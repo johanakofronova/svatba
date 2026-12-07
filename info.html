@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFF7F5">
+<meta name="robots" content="noindex, nofollow">
+<title>Všechno důležité · Šimon a Johanka</title>
+<meta name="description" content="Všechno, co potřebuješ vědět o svatbě Šimona a Johanky 21. 8. 2027 v Řehovicích.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E30F18;--text:var(--red);--paper:#FFF7F5;--line:color-mix(in srgb,var(--red) 22%,transparent);--nav:88px;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 16px)}
+body{margin:0;background:var(--paper);color:var(--red);font:400 clamp(19px,1.7vw,22px)/1.5 'Instrument Serif',Georgia,serif}
+a{color:inherit}
+img{display:block;max-width:100%}
+
+/* lišta s ilustracemi nahoře – kotvy na sekce */
+.nav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1.5px solid var(--line)}
+.nav-in{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:8px;padding:8px clamp(10px,3vw,28px)}
+.home{flex:none;font-style:italic;font-size:18px;text-decoration:none;padding:6px 8px 6px 0;white-space:nowrap}
+.home:hover{text-decoration:underline}
+.nav nav{flex:1;min-width:0}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;justify-content:space-between}
+.nav ul::-webkit-scrollbar{display:none}
+.nav li a{display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;padding:4px 8px;border-radius:12px;min-width:74px;transition:background .2s}
+.nav li img{height:44px;width:auto;max-width:64px;object-fit:contain;transition:transform .25s}
+.nav li span{font-size:14px;line-height:1.1;white-space:nowrap;font-style:italic}
+.nav li a:hover img{transform:rotate(-6deg) scale(1.08)}
+.nav li a.on{background:color-mix(in srgb,var(--red) 9%,transparent)}
+.nav li a.on img{transform:scale(1.1)}
+
+main{max-width:1000px;margin:0 auto;padding:0 clamp(18px,5vw,48px) 80px}
+.sec{padding:clamp(56px,9vw,96px) 0 clamp(20px,4vw,40px);border-bottom:1.5px dashed var(--line)}
+.sec:last-of-type{border-bottom:0}
+.sec h2{margin:0 0 clamp(20px,3vw,32px)}
+.sec h2 img.hand{--line:clamp(14px,2.1vw,22px);height:calc(var(--k) * var(--line));width:auto;max-width:100%}
+.sec h2.type{font:italic 400 clamp(40px,6vw,62px)/1.05 'Instrument Serif',Georgia,serif;letter-spacing:-.01em}
+.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(24px,5vw,56px);align-items:start}
+.body .ilu{width:100%;max-height:340px;object-fit:contain;justify-self:center}
+.sec:nth-of-type(even) .body{grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}
+.sec:nth-of-type(even) .body .ilu{order:-1}
+p{margin:0 0 1.1em;max-width:34em;color:var(--text);line-height:1.55}
+.body li,.time .w,.card p,.f label.t,.others li{color:var(--text)}
+h3{font:italic 400 clamp(26px,3vw,32px)/1.15 'Instrument Serif',Georgia,serif;margin:2.4em 0 .6em}
+.body > div > h3:first-child,.body > div > p:first-child + h3{margin-top:1.4em}
+.big{margin-bottom:.9em}
+.big{font-size:clamp(34px,5vw,52px);line-height:1.1;margin-bottom:.5em}
+
+/* místa a karty */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px 28px;margin:18px 0 6px}
+.card{padding:4px 0}
+.card b{display:block;font-weight:400;font-style:italic;font-size:1.25em;line-height:1.15;margin-bottom:4px}
+.card p{margin:0 0 .5em;font-size:.95em}
+.place{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.place .pin{width:22px;height:30px;color:var(--red);grid-row:span 2}
+.place b{margin:0}
+.place .links{font-size:.82em;gap:2px 12px;flex-wrap:nowrap}
+.links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9em}
+
+.btn{background:transparent;color:inherit;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:8px;margin:8px 0 4px;padding:10px 22px;border:1.5px solid var(--red);border-radius:999px;text-decoration:none;font-style:italic;font-size:1.05em;transition:background .2s,color .2s}
+.btn:hover{background:var(--red);color:var(--paper)}
+.btn.soon{border-style:dashed;opacity:.75;pointer-events:none}
+
+/* harmonogram */
+.time{list-style:none;margin:0;padding:0;position:relative}
+.time::before{content:"";position:absolute;left:5.2em;top:.6em;bottom:.6em;border-left:1.5px dashed var(--red);opacity:.5}
+.time li{display:grid;grid-template-columns:4.6em 1fr;gap:1.4em;align-items:baseline;padding:.45em 0;position:relative}
+.time li::after{content:"";position:absolute;left:calc(5.2em - 5px);top:1.05em;width:9px;height:9px;border-radius:50%;background:var(--red)}
+.time .t{font-style:italic;font-size:1.35em;text-align:right;line-height:1}
+.time .w{font-size:1.15em;line-height:1.3}
+.time .w small{display:block;font-size:.8em;opacity:.8}
+
+.note h3{margin-top:1.4em}
+.alt{font-style:italic;font-size:.92em;margin-top:.5em}
+.list{margin:0 0 .8em;padding-left:1.1em}
+.list li{margin:.15em 0}
+.list li::marker{content:'✦  '}
+.extra{display:flex;gap:18px;align-items:flex-end;margin-top:22px}
+.extra img{height:96px;width:auto}
+
+footer{text-align:center;padding:30px 0 60px;font-style:italic}
+footer img{height:110px;margin:0 auto 10px}
+
+@media (max-width:760px){
+  :root{--nav:80px}
+  .body,.sec:nth-of-type(even) .body{grid-template-columns:1fr}
+  .body .ilu{order:-1;max-height:200px;width:auto;justify-self:start}
+  .home{display:none}
+  .nav ul{justify-content:flex-start}
+  .nav li a{min-width:66px;padding:4px 6px}
+  .nav li img{height:38px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nav li img{transition:none}}
+/* formulář */
+.f{display:grid;gap:36px;margin-top:6px}
+.f fieldset{border:0;margin:0;padding:0;display:grid;gap:12px}
+.f legend{font:italic 400 clamp(24px,2.6vw,29px)/1.15 'Instrument Serif',Georgia,serif;margin-bottom:8px;padding:0}
+.f .hint{font-size:.85em;color:var(--text);margin:-6px 0 4px}
+.f label.t{display:grid;gap:4px;font-size:.9em}
+.f input[type=text],.f input[type=tel],.f input[type=number],.f textarea{font:inherit;font-size:1em;color:var(--red);background:#fff8;border:0;border-bottom:1.5px solid var(--red);border-radius:0;padding:6px 2px;width:100%;outline:none}
+.f textarea{min-height:90px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;resize:vertical}
+.f input:focus,.f textarea:focus{background:#fff}
+.f ::placeholder{color:var(--red);opacity:.45}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;font-size:.92em;transition:background .15s,border-color .15s}
+.chips input:checked+span{background:var(--red);color:var(--paper);border-color:var(--red)}
+.chips input:focus-visible+span{outline:2px solid var(--red);outline-offset:2px}
+.person{border:1.5px solid var(--line);border-radius:16px;padding:14px 16px 16px;display:grid;gap:12px;position:relative}
+.person .who{font-style:italic;font-size:.95em}
+.person .rm{position:absolute;top:8px;right:10px;background:none;border:0;color:var(--red);font:inherit;font-size:.9em;cursor:pointer;text-decoration:underline}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.add{justify-self:start;background:none;border:1.5px dashed var(--red);color:var(--red);border-radius:999px;padding:6px 16px;font:italic 1em 'Instrument Serif',Georgia,serif;cursor:pointer}
+.add:hover{background:color-mix(in srgb,var(--red) 8%,transparent)}
+.link{background:none;border:0;padding:0;color:var(--red);font:inherit;text-decoration:underline;cursor:pointer;justify-self:start}
+.sub{display:grid;gap:10px;padding-left:14px;border-left:1.5px dashed var(--line)}
+.loan{display:grid;grid-template-columns:auto 1fr 110px;gap:10px;align-items:center}
+:focus{outline:none}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:6px}
+.age output{font-style:italic;font-size:1.1em}
+.age input[type=range]{width:100%;accent-color:var(--red);height:28px}
+.loan input[type=checkbox]{accent-color:var(--red);width:19px;height:19px;margin:0}
+.loan{cursor:pointer}
+.loan .kolik{display:none}
+.loan:has(input:checked) .kolik{display:block}
+.f .send{justify-self:start;font:italic 1.15em 'Instrument Serif',Georgia,serif;color:var(--paper);background:var(--red);border:0;border-radius:999px;padding:12px 30px;cursor:pointer}
+.f .send:disabled{opacity:.5;cursor:wait}
+.msg{font-style:italic}
+.msg.err{text-decoration:underline wavy}
+.hp{position:absolute;left:-9999px}
+[hidden]{display:none !important}
+dialog{border:0;border-radius:22px;padding:0;max-width:min(560px,94vw);width:100%;background:var(--paper);color:var(--red);box-shadow:0 20px 60px #0003}
+dialog.wide{max-width:min(900px,96vw)}
+dialog.wide iframe{display:block;width:100%;height:70vh;border:0;border-radius:12px;background:#fff;margin-top:10px}
+dialog h4{font:italic 400 1.2em/1.2 'Instrument Serif',Georgia,serif;margin:14px 0 4px}
+.tips li{font-size:1.1em}
+dialog::backdrop{background:#2c0a0b55}
+dialog .in{padding:26px clamp(18px,4vw,30px) 28px;max-height:86vh;overflow:auto}
+dialog h3{margin:0 0 6px}
+dialog .x{position:sticky;top:0;float:right;background:none;border:0;color:var(--red);font-size:28px;line-height:1;cursor:pointer;margin:-8px -6px 0 0}
+.others{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.others li{border-bottom:1px dashed var(--line);padding:4px 0}
+.others li small{opacity:.75}
+@media (max-width:560px){.row,.sub .row{grid-template-columns:1fr 1fr !important}.loan{grid-template-columns:auto 1fr}.loan .kolik{grid-column:2}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="home" href="./">← hrebecti.cz</a>
+    <nav aria-label="Sekce"><ul>
+      <li><a href="#kdy-a-kde"><img src="ilustrace/hvezdy.svg" alt=""><span>kdy a kde</span></a></li>
+      <li><a href="#harmonogram"><img src="ilustrace/parket.svg" alt=""><span>harmonogram</span></a></li>
+      <li><a href="#spinkat"><img src="ilustrace/stan.svg" alt=""><span>spinkání</span></a></li>
+      <li><a href="#obleceni"><img src="ilustrace/hvezda-kozacky.svg" alt=""><span>co si vzít</span></a></li>
+      <li><a href="#dary"><img src="ilustrace/darek.svg" alt=""><span>dary</span></a></li>
+      <li><a href="#nevim"><img src="ilustrace/vino.svg" alt=""><span>nevím</span></a></li>
+    
+      <li><a href="#tesit"><img src="ilustrace/sampus.svg" alt=""><span>přijedeš?</span></a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main>
+  <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Všechno důležité o svatbě Šimona a Johanky</h1>
+
+  <section class="sec" id="kdy-a-kde">
+    <h2><img class="hand" style="--k:5.33" src="nadpisy/kdy-a-kde.svg" alt="Kdy a kde?"></h2>
+    <div class="body">
+      <div>
+        <p class="big">21. 8. 2027, Řehovice</p>
+        <p>Sejdeme se na místě, kde bude celá párty. Na obřad to odtud je jen kousek, dojdeme tam společně pěšky.</p>
+        <div class="cards">
+          <div class="card place"><svg class="pin" viewBox="0 0 24 32" aria-hidden="true"><path d="M12 1.5C6.2 1.5 1.8 5.9 1.8 11.6c0 7.4 8.6 17 9.6 18.1.3.4.9.4 1.2 0 1-1.1 9.6-10.7 9.6-18.1C22.2 5.9 17.8 1.5 12 1.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="11.6" r="3.6" fill="currentColor"/></svg><b>Obřad</b>
+            <div class="links"><a href="https://mapy.com/fnc/v1/showmap?mapset=outdoor&amp;center=14.5429275,49.7243661&amp;zoom=17&amp;marker=true" target="_blank" rel="noopener">Mapy.com</a><a href="https://www.google.com/maps/search/?api=1&amp;query=49.7243661,14.5429275" target="_blank" rel="noopener">Google Maps</a></div></div>
+          <div class="card place"><svg class="pin" viewBox="0 0 24 32" aria-hidden="true"><path d="M12 1.5C6.2 1.5 1.8 5.9 1.8 11.6c0 7.4 8.6 17 9.6 18.1.3.4.9.4 1.2 0 1-1.1 9.6-10.7 9.6-18.1C22.2 5.9 17.8 1.5 12 1.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="11.6" r="3.6" fill="currentColor"/></svg><b>Párty</b>
+            <div class="links"><a href="https://mapy.com/fnc/v1/showmap?mapset=outdoor&amp;center=14.5419422,49.7263189&amp;zoom=17&amp;marker=true" target="_blank" rel="noopener">Mapy.com</a><a href="https://www.google.com/maps/search/?api=1&amp;query=49.7263189,14.5419422" target="_blank" rel="noopener">Google Maps</a></div></div>
+        </div>
+
+        <h3>Jak se tam dostanu?</h3>
+        <p>Dostat se můžeš autobusem, ale lepší to budeš mít autem. Místa na zaparkování bude snad dost.</p>
+        <p>Přes den i v noci bude jezdit auto, které tě vyzvedne kdekoliv zhruba do 20 km od svatby. Už teď víš, že budeš chtít odvézt? Dej nám vědět, ať to naplánujeme.</p>
+        <button class="btn" type="button" data-open="dlg-odvoz">Potřebuju odvoz →</button>
+
+        <h3>Děti a pejsci</h3>
+        <p>Na děti se těšíme! Budou pro ně připravené aktivity, tak je snad i zabavíme.</p>
+        <p>Pejsky nechte prosím doma. Budeme uprostřed vesnice na místě bez plotu, tak ať se nám nezaběhnou.</p>
+      </div>
+      <img class="ilu" src="ilustrace/hvezdy.svg" alt="">
+    </div>
+  </section>
+
+  <section class="sec" id="harmonogram">
+    <h2><img class="hand" style="--k:5.1" src="nadpisy/harmonogram.svg" alt="Harmonogram"></h2>
+    <div class="body">
+      <div>
+      <ol class="time">
+        <li><span class="t">14:00</span><span class="w">Začínáme!</span></li>
+        <li><span class="t">15:00</span><span class="w">Obřad</span></li>
+        <li><span class="t">pak</span><span class="w">Focení</span></li>
+        <li><span class="t">a pak</span><span class="w">Jídlo, tancování, pártošení a pití</span></li>
+      </ol>
+      <p class="alt" style="margin-top:1.6em">Jak se bude svatba blížit, doplníme podrobnosti.</p>
+      </div>
+      <img class="ilu" src="ilustrace/parket.svg" alt="">
+    </div>
+  </section>
+
+  <section class="sec" id="spinkat">
+    <h2><img class="hand" style="--k:7.5" src="nadpisy/spinkat.svg" alt="A kde budu spinkat?"></h2>
+    <div class="body">
+      <div>
+        <p>Buď si najdi ubytování v okolí, nebo přespi s námi ve stanu či v autě.</p>
+        <h3>Ubytování</h3>
+        <p>Tipy na ubytování v okolí jsme sepsali sem:</p>
+        <a class="btn" href="https://docs.google.com/document/d/11ziyMhGG7iAAPK39G3dSDXEA9_TyhawhV6dtusEZ2uw/edit?tab=t.0" target="_blank" rel="noopener">Tipy na ubytování →</a>
+        <h3>Stan nebo auto</h3>
+        <div class="cards">
+          <div class="card"><b>Párty sekce</b><p>Na hřišti a u hřiště. Pro ty, kdo chtějí být u toho až do poslední písničky.</p></div>
+          <div class="card"><b>Klidná sekce</b><p>Na zahradě u Kofroňů a na louce naproti nim. Pro ty, kdo se chtějí v noci vyspat.</p></div>
+        </div>
+      </div>
+      <img class="ilu" src="ilustrace/stan.svg" alt="">
+    </div>
+  </section>
+
+  <section class="sec" id="obleceni">
+    <h2><img class="hand" style="--k:3.35" src="nadpisy/obleceni.svg" alt="Co si mám vzít?"></h2>
+    <div class="body">
+      <div>
+        <p>Nemáme barevnou paletu ani dresscode. Vem si na sebe cokoliv, v čem ti bude hezky a příjemně.</p>
+        <p>Celý den budeme venku, tak tomu oblečení přizpůsob.</p>
+        <p>Johanka bude v šatech, Šimon snad v obleku.</p>
+        <h3>Ohýnek a kytary</h3>
+        <p>Jsme skauti. Takže samozřejmě bude i ohýnek a zpívání u něj. Přivez kytaru nebo jiný nástroj a tvůj oblíbený zpěvník. Děkujem!</p>
+        <p>Neboj ale, bude se i tancovat s hudbou, jen trochu někde jinde. Každý si vybere, co bude chtít.</p>
+        <h3>Sháníme</h3>
+        <p>Máš doma něco z tohohle navíc? Půjč nám to, po svatbě to vrátíme.</p>
+        <ul class="list" id="shanime"><li>fotbálek</li><li>šipky</li><li>venkovní hry pro děti</li><li>světýlka na baterky</li></ul>
+        <button class="btn" type="button" data-open="dlg-pujcka">Půjčím něco →</button>
+        <p class="alt">Nebo vyplň dole <a href="#tesit">ve formuláři</a> se vším najednou.</p>
+        <div class="extra"><img src="ilustrace/pivo.svg" alt=""></div>
+      </div>
+      <img class="ilu" src="ilustrace/hvezda-kozacky.svg" alt="">
+    </div>
+  </section>
+
+  <section class="sec" id="dary">
+    <h2><img class="hand" style="--k:5.72" src="nadpisy/dary.svg" alt="Dary"></h2>
+    <div class="body">
+      <div>
+        <p>Nejradši jsme za to, že za námi přijedeš. Žádné dary neočekáváme.</p>
+        <p>Kdybyste ale přece jen něco chtěli přivézt, budeme rádi za něco, co na svatbě můžeme sníst nebo vypít všichni společně. Třeba sud piva, víno, tvůj nejlepší koláč nebo pomazánku.</p>
+        <p>Přivezeš něco? Moc moc moc děkujeme! Dej vědět, prosím, alespoň týden dopředu.</p>
+        <button class="btn" type="button" data-open="dlg-dobrota">Přivezu dobrotu →</button> <button class="link" type="button" data-open="dlg-list" style="margin-left:10px">co už ostatní vezou?</button>
+        <p class="alt">Nebo vyplň dole <a href="#tesit">ve formuláři</a> se vším najednou.</p>
+        <div class="extra"><img src="ilustrace/lahev.svg" alt=""></div>
+        <p style="margin-top:28px">A jestli ani to ti nestačí, budeme rádi za penízek do obálky jako příspěvek na naši plánovanou cestu za klokany.</p>
+        <div class="extra"><img src="ilustrace/znamka-australie.svg" alt=""></div>
+      </div>
+      <img class="ilu" src="ilustrace/darek.svg" alt="">
+    </div>
+  </section>
+
+  <section class="sec" id="nevim">
+    <h2><img class="hand" style="--k:6.86" src="nadpisy/nevim.svg" alt="A co když nevím?"></h2>
+    <div class="body">
+      <div>
+        <p>To se může stát. Nejlepší bude ozvat se Johance. Napiš jí nebo jí zavolej.</p>
+        <p>Zkusit můžeš taky Johančina svědka Tomáše. Nebo zkus štěstí u Šimonových svědků – Pepy nebo Matěje.</p>
+      </div>
+      <img class="ilu" src="ilustrace/vino.svg" alt="">
+    </div>
+  </section>
+  <section class="sec" id="tesit">
+    <h2><img class="hand" style="--k:7.68" src="nadpisy/tesit.svg" alt="Můžeme se na tebe těšit?"></h2>
+    <div class="body">
+      <div>
+        <p>Vyplň nám prosím tenhle formulář, ať víme všechno důležité. Díkys! &lt;3</p>
+        <p class="big" style="font-size:clamp(24px,3vw,32px);font-style:italic">Vyplň nejpozději do 30. 5. 2027</p>
+        <form class="f" id="rsvp" data-type="rsvp" novalidate>
+          <input class="hp" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <fieldset>
+            <legend>Přijedeš?</legend>
+            <div class="chips">
+              <label><input type="radio" name="prijede" value="ano" checked><span>Jasně, přijedu!</span></label>
+              <label><input type="radio" name="prijede" value="ne"><span>Bohužel nemůžu</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="no" hidden>
+            <legend>Kdo jsi?</legend>
+            <label class="t">Jméno a příjmení<input type="text" name="ne_jmeno" autocomplete="name"></label>
+          </fieldset>
+
+          <fieldset class="yes">
+            <legend>Kdo přijede?</legend>
+            <p class="hint">Napiš sebe a přidej každého, kdo jede s tebou.</p>
+            <div class="people"></div>
+            <button type="button" class="add" data-add-person>+ přidat dalšího člověka</button>
+          </fieldset>
+
+          <fieldset class="yes">
+            <legend>Telefon</legend>
+            <label class="t">Ať se ti můžou kdyžtak dovolat svědci
+              <input type="tel" name="telefon" autocomplete="tel" placeholder="např. 777 123 456"></label>
+          </fieldset>
+
+          <div class="yes">
+          <fieldset>
+            <legend>Kde budeš spát?</legend>
+            <div class="chips">
+              <label><input type="radio" name="spani" value="ubytování v okolí"><span>ubytování v okolí</span></label>
+              <label><input type="radio" name="spani" value="stan"><span>stan</span></label>
+              <label><input type="radio" name="spani" value="auto"><span>auto</span></label>
+              <label><input type="radio" name="spani" value="jedu domů"><span>jedu domů</span></label>
+              <label><input type="radio" name="spani" value="ještě nevím"><span>ještě nevím</span></label>
+            </div>
+            <div class="sub" data-show-if="spani=stan,auto" hidden>
+              <div class="chips">
+                <label><input type="radio" name="sekce" value="párty sekce"><span>párty sekce</span></label>
+                <label><input type="radio" name="sekce" value="klidná sekce"><span>klidná sekce</span></label>
+              </div>
+            </div>
+          </fieldset>
+          </div>
+
+          <div class="yes" data-part="odvoz"></div>
+          <div class="yes" data-part="dobroty"></div>
+
+          <div class="yes" data-part="pujcka"></div>
+
+          <fieldset>
+            <legend>Vzkaz pro nás</legend>
+            <textarea name="vzkaz" placeholder="cokoliv nám chceš napsat"></textarea>
+          </fieldset>
+
+          <button class="send" type="submit">Odeslat</button>
+          <p class="msg" aria-live="polite"></p>
+        </form>
+      </div>
+      <img class="ilu" src="ilustrace/sampus.svg" alt="">
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <img src="ilustrace/hvezda-kozacky.svg" alt="">
+  <a href="./">Šimon a Johanka · 21. 8. 2027 · Řehovice</a>
+</footer>
+
+<script>
+/* kotvy: posun na sekci skriptem, ať to funguje i tam, kde prohlížeč kotvy zahazuje */
+const go=(id,smooth)=>{const el=document.getElementById(id);if(!el)return;const y=el.getBoundingClientRect().top+window.scrollY-(document.querySelector('.nav').offsetHeight+12);window.scrollTo({top:y,behavior:smooth?'smooth':'auto'});try{history.replaceState(null,'','#'+id)}catch(e){}};
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(a.hash.slice(1),true)}));
+window.addEventListener('load',()=>{let id=location.hash.slice(1);try{id=id||sessionStorage.getItem('sekce')||'';sessionStorage.removeItem('sekce')}catch(e){}if(id)setTimeout(()=>go(id,false),50)});
+/* zvýraznění sekce v liště: aktivní je poslední sekce, jejíž začátek už je pod lištou */
+const nav=[...document.querySelectorAll('.nav li a')];
+const secs=[...document.querySelectorAll('.sec')];
+let cur='';
+const setOn=id=>{if(id===cur)return;cur=id;nav.forEach(a=>{const on=a.hash==='#'+id;a.classList.toggle('on',on);if(on){const ul=a.closest('ul');ul.scrollTo({left:a.parentElement.offsetLeft-ul.clientWidth/2+a.parentElement.offsetWidth/2,behavior:'smooth'})}})};
+const spy=()=>{const line=document.querySelector('.nav').offsetHeight+Math.min(160,window.innerHeight*0.25);let id=secs[0].id;
+  for(const s of secs){if(s.getBoundingClientRect().top<=line)id=s.id}
+  if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)id=secs[secs.length-1].id;
+  setOn(id)};
+addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);spy();
+nav.forEach(a=>a.addEventListener('click',()=>setOn(a.hash.slice(1))));
+</script>
+<dialog id="dlg-odvoz"><div class="in">
+  <button class="x" type="button" data-close aria-label="Zavřít">×</button>
+  <h3>Potřebuju odvoz</h3>
+  <form class="f" data-type="odvoz" novalidate>
+    <input class="hp" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="t">Jméno a příjmení<input type="text" name="jmeno" autocomplete="name" required></label>
+    <label class="t">Telefon<input type="tel" name="telefon" autocomplete="tel" required></label>
+    <div data-part="odvoz"></div>
+    <button class="send" type="submit">Odeslat</button>
+    <p class="msg" aria-live="polite"></p>
+  </form>
+</div></dialog>
+
+<dialog id="dlg-dobrota"><div class="in">
+  <button class="x" type="button" data-close aria-label="Zavřít">×</button>
+  <h3>Přivezu dobrotu</h3>
+  <form class="f" data-type="dobrota" novalidate>
+    <input class="hp" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="t">Jméno a příjmení<input type="text" name="jmeno" autocomplete="name" required></label>
+    <div data-part="dobroty"></div>
+    <button class="send" type="submit">Odeslat</button>
+    <p class="msg" aria-live="polite"></p>
+  </form>
+</div></dialog>
+
+<dialog id="dlg-pujcka"><div class="in">
+  <button class="x" type="button" data-close aria-label="Zavřít">×</button>
+  <h3>Půjčím věci</h3>
+  <form class="f" data-type="pujcka" novalidate>
+    <input class="hp" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="t">Jméno a příjmení<input type="text" name="jmeno" autocomplete="name" required></label>
+    <div data-part="pujcka"></div>
+    <button class="send" type="submit">Odeslat</button>
+    <p class="msg" aria-live="polite"></p>
+  </form>
+</div></dialog>
+
+<dialog id="dlg-list"><div class="in">
+  <button class="x" type="button" data-close aria-label="Zavřít">×</button>
+  <h3>Co už ostatní vezou</h3>
+  <ul class="others"></ul>
+</div></dialog>
+<script>
+/* ===== FORMULÁŘ =====
+   Sem vlož adresu nasazeného Apps Scriptu (končí na /exec). Dokud je prázdná, formulář běží v ukázkovém režimu. */
+const SCRIPT_URL='';
+
+const DEMO={dobroty:[],pujcovani:[{predmet:'fotbálek'},{predmet:'šipky'},{predmet:'venkovní hry pro děti'},{predmet:'světýlka na baterky'}]};
+let DATA={dobroty:[],pujcovani:[]};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let uid=0;
+
+const PARTS={
+  odvoz:()=>`<fieldset><legend>Potřebuješ odvoz?</legend>
+    <p class="hint">Přes den i v noci bude jezdit auto, které tě vyzvedne kdekoliv zhruba do 20 km od svatby. Jestli jo, kdy a kde?</p>
+    <div class="chips">
+      <label><input type="checkbox" name="tam"><span>na svatbu</span></label>
+      <label><input type="checkbox" name="zpet"><span>ze svatby</span></label>
+    </div>
+    <div class="sub" data-show-if="tam=on" hidden><div class="row" style="grid-template-columns:2fr 2fr 1fr">
+      <label class="t">Odkud<input type="text" name="tam_odkud" placeholder="např. zastávka v Divišově"></label>
+      <label class="t">Kdy<input type="text" name="tam_kdy" placeholder="např. v sobotu ve 12"></label>
+      <label class="t">Kolik vás bude?<input type="number" name="tam_pocet" min="1" max="9" value="1"></label></div></div>
+    <div class="sub" data-show-if="zpet=on" hidden><div class="row" style="grid-template-columns:2fr 2fr 1fr">
+      <label class="t">Kam<input type="text" name="zpet_kam" placeholder="např. Benešov, nádraží"></label>
+      <label class="t">Kdy<input type="text" name="zpet_kdy" placeholder="např. v neděli ráno"></label>
+      <label class="t">Kolik vás bude?<input type="number" name="zpet_pocet" min="1" max="9" value="1"></label></div></div>
+  </fieldset>`,
+  dobroty:()=>`<fieldset><legend>Přivezeš nějakou dobrotu?</legend>
+    <p class="hint">Moc moc moc děkujeme! Co, kolik a kdy přivezeš? Dej vědět, prosím, alespoň týden dopředu.</p>
+    <button type="button" class="link" data-open="dlg-list">Co už ostatní vezou?</button>
+    <div class="treats"></div>
+    <button type="button" class="add" data-add-treat>+ další dobrota</button>
+  </fieldset>`,
+  pujcka:()=>`<fieldset><legend>Můžeš nám něco půjčit?</legend>
+    <p class="hint">Snažíme se nekupovat věci na jedno použití. Proto se chceme zeptat, můžeš nám půjčit něco z tohohle seznamu? Po svatbě to vrátíme.</p>
+    <div class="loans"></div>
+    <label class="t">Poznámka / detail<input type="text" name="l_poznamka" placeholder="např. fotbálek ti přivezu v pátek, světýlek mám 5"></label>
+  </fieldset>`
+};
+const treatRow=()=>`<div class="row treat">
+  <label class="t">Co<input type="text" name="d_co" placeholder="bábovka"></label>
+  <label class="t">Kolik<input type="text" name="d_kolik" placeholder="1 plech"></label>
+  <label class="t">Kdy<input type="text" name="d_kdy" placeholder="v sobotu ráno"></label></div>`;
+const roky=n=>n===0?'do 1 roku':n===1?'1 rok':n<5?n+' roky':n+' let';
+const DIETS=['vegetarián','vegan','bez lepku','bez laktózy','jiné'];
+const personBlock=first=>{const n=++uid;return `<div class="person">
+  ${first?'<span class="who">Ty</span>':`<span class="who">Další člověk</span><button type="button" class="rm" data-rm>odebrat</button>`}
+  <label class="t">Jméno a příjmení<input type="text" name="p_jmeno" autocomplete="${first?'name':'off'}"></label>
+  <div class="chips">
+    <label><input type="radio" name="p_typ_${n}" value="dospělák" checked><span>dospělák</span></label>
+    <label><input type="radio" name="p_typ_${n}" value="dítě"><span>dítě</span></label>
+  </div>
+  <label class="t age" data-show-if="p_typ_${n}=dítě" hidden>Kolik let? (ať víme kvůli aktivitám) <output>5 let</output><input type="range" name="p_vek" min="0" max="17" step="1" value="5"></label>
+  <div class="diet"><span class="hint">Stravovací omezení</span>
+    <div class="chips">${DIETS.map(d=>`<label><input type="checkbox" name="p_diet_${n}" value="${d}"><span>${d}</span></label>`).join('')}</div>
+    <label class="t" data-show-if="p_diet_${n}=jiné" hidden>Jaké?<input type="text" name="p_jine"></label></div>
+</div>`};
+
+function renderLoans(){const sh=document.getElementById('shanime');if(sh)sh.innerHTML=DATA.pujcovani.length?DATA.pujcovani.map(x=>`<li>${esc(x.predmet)}</li>`).join(''):'<li>teď nic, díky!</li>';
+  document.querySelectorAll('.loans').forEach(box=>{
+  box.innerHTML=DATA.pujcovani.length?DATA.pujcovani.map((x,i)=>`<label class="loan"><input type="checkbox" name="l_${i}" value="${esc(x.predmet)}"><span>${esc(x.predmet)}</span><input class="kolik" type="text" name="l_kolik_${i}" placeholder="kolik"></label>`).join(''):'<p class="hint">Teď nic nesháníme, díky!</p>'})}
+function renderOthers(){const ul=document.querySelector('#dlg-list .others');
+  ul.innerHTML=DATA.dobroty.length?DATA.dobroty.map(d=>`<li>${esc(d.co)}${d.kolik?` <small>· ${esc(d.kolik)}</small>`:''}</li>`).join(''):'<li>Zatím nikdo nic, buď první!</li>'}
+function sync(form){
+  const fd=new FormData(form);
+  form.querySelectorAll('[data-show-if]').forEach(el=>{const [k,v]=el.dataset.showIf.split('=');const vals=v.split(',');el.hidden=!fd.getAll(k).some(x=>vals.includes(x))});
+  if(form.id==='rsvp'){const no=fd.get('prijede')==='ne';form.querySelectorAll('.yes,.diet,[data-add-person]').forEach(el=>el.hidden=no);form.querySelectorAll('.no').forEach(el=>el.hidden=!no);form.querySelectorAll('.diet [data-show-if]').forEach(el=>{if(no)el.hidden=true})}
+}
+function setup(form){
+  form.querySelectorAll('[data-part]').forEach(el=>el.innerHTML=PARTS[el.dataset.part]());
+  form.querySelectorAll('.treats').forEach(t=>t.innerHTML=treatRow());
+  const ppl=form.querySelector('.people'); if(ppl) ppl.innerHTML=personBlock(true);
+  form.addEventListener('change',()=>sync(form));
+  form.addEventListener('input',e=>{if(e.target.name==='p_vek')e.target.previousElementSibling.textContent=roky(+e.target.value)});
+  form.addEventListener('click',e=>{
+    if(e.target.closest('[data-add-person]')){ppl.insertAdjacentHTML('beforeend',personBlock(false));ppl.lastElementChild.querySelector('input').focus();sync(form)}
+    if(e.target.closest('[data-rm]')){e.target.closest('.person').remove()}
+    if(e.target.closest('[data-add-treat]')){const t=form.querySelector('.treats');t.insertAdjacentHTML('beforeend',treatRow());t.lastElementChild.querySelector('input').focus()}
+  });
+  form.addEventListener('input',()=>{const m=form.querySelector('.msg');if(m.classList.contains('err')){m.textContent='';m.classList.remove('err')}});
+  form.addEventListener('submit',e=>{e.preventDefault();send(form)});
+  sync(form);
+}
+const val=(root,sel)=>(root.querySelector(sel)?.value||'').trim();
+function collect(form){
+  const type=form.dataset.type, fd=new FormData(form);
+  const p={type,web:fd.get('web')||''};
+  if(type==='rsvp'){
+    p.prijede=fd.get('prijede');
+    p.lide=[...form.querySelectorAll('.person')].map(el=>{const t=el.querySelector('input[type=radio]:checked').value;return{jmeno:val(el,'[name=p_jmeno]'),typ:t,vek:t==='dítě'?val(el,'[name=p_vek]'):'',omezeni:[...el.querySelectorAll('.diet input[type=checkbox]:checked')].map(c=>c.value).filter(v=>v!=='jiné').concat(el.querySelector('.diet input[value="jiné"]:checked')?['jiné: '+val(el,'[name=p_jine]')]:[])}}).filter(x=>x.jmeno);
+    p.jmeno=p.lide[0]?.jmeno||'';p.telefon=(fd.get('telefon')||'').trim();p.vzkaz=(fd.get('vzkaz')||'').trim();
+    if(p.prijede==='ne'){p.jmeno=(fd.get('ne_jmeno')||'').trim();p.lide=[];p.telefon='';return p}
+    p.spani=fd.get('spani')||'';p.sekce=['stan','auto'].includes(p.spani)?(fd.get('sekce')||''):'';
+  } else {p.jmeno=(fd.get('jmeno')||'').trim();p.telefon=(fd.get('telefon')||'').trim()}
+  if(form.querySelector('[data-part=odvoz]')){p.odvoz={tam:fd.get('tam')?{odkud:(fd.get('tam_odkud')||'').trim(),kdy:(fd.get('tam_kdy')||'').trim(),pocet:fd.get('tam_pocet')||'1'}:null,zpet:fd.get('zpet')?{kam:(fd.get('zpet_kam')||'').trim(),kdy:(fd.get('zpet_kdy')||'').trim(),pocet:fd.get('zpet_pocet')||'1'}:null}}
+  if(form.querySelector('.treats')){p.dobroty=[...form.querySelectorAll('.treat')].map(r=>({co:val(r,'[name=d_co]'),kolik:val(r,'[name=d_kolik]'),kdy:val(r,'[name=d_kdy]')})).filter(x=>x.co)}
+  if(form.querySelector('.loans')){p.pujcim=[...form.querySelectorAll('.loan')].filter(l=>l.querySelector('input[type=checkbox]').checked).map(l=>({predmet:l.querySelector('input[type=checkbox]').value,kolik:val(l,'.kolik')}));p.pujcka_poznamka=val(form,'[name=l_poznamka]')}
+  return p;
+}
+function check(p){
+  if(!p.jmeno)return 'Napiš prosím jméno.';
+  if(p.type==='odvoz'){if(!p.telefon)return 'Napiš prosím telefon, ať se domluvíme.';if(!p.odvoz.tam&&!p.odvoz.zpet)return 'Zaškrtni, jestli potřebuješ odvoz na svatbu, ze svatby, nebo obojí.';if(p.odvoz.tam&&!p.odvoz.tam.odkud||p.odvoz.zpet&&!p.odvoz.zpet.kam)return 'Napiš prosím, odkud nebo kam.'}
+  if(p.type==='dobrota'&&!p.dobroty.length)return 'Napiš prosím, co přivezeš.';
+  if(p.type==='pujcka'&&!p.pujcim.length)return 'Zaškrtni prosím, co půjčíš.';
+  if(p.type==='rsvp'&&p.odvoz&&(p.odvoz.tam&&!p.odvoz.tam.odkud||p.odvoz.zpet&&!p.odvoz.zpet.kam))return 'U odvozu napiš prosím, odkud nebo kam.';
+  return '';
+}
+async function send(form){
+  const m=form.querySelector('.msg'),b=form.querySelector('.send'),p=collect(form),err=check(p);
+  m.classList.remove('err');
+  if(err){m.textContent=err;m.classList.add('err');return}
+  window.__lastPayload=p;
+  if(!SCRIPT_URL){m.textContent='Formulář zatím není napojený na tabulku (ukázkový režim), nic se neodeslalo.';return}
+  b.disabled=true;m.textContent='Odesílám…';
+  try{
+    const r=await fetch(SCRIPT_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p)});
+    const j=await r.json(); if(!j.ok)throw new Error(j.error||'chyba');
+    const thanks={rsvp:p.prijede==='ne'?'Díky, že ses ozval/a. Budeš nám chybět!':'Díky! Máme to. Těšíme se na tebe!',odvoz:'Díky, odvoz máme zapsaný. Ozveme se.',dobrota:'Díky, dobrota je zapsaná!',pujcka:'Díky moc, zapsali jsme si to!'}[p.type];
+    form.innerHTML=`<p class="big" style="font-style:italic">${thanks}</p>`;
+    load();
+  }catch(e){b.disabled=false;m.classList.add('err');m.textContent='Nepovedlo se to odeslat. Zkus to prosím znovu, nebo napiš Johance.'}
+}
+async function load(){
+  if(!SCRIPT_URL){DATA=DEMO}else{try{const r=await fetch(SCRIPT_URL+'?a=data');DATA=await r.json()}catch(e){}}
+  renderLoans();renderOthers();
+}
+document.querySelectorAll('form.f').forEach(setup);
+document.addEventListener('click',e=>{
+  const o=e.target.closest('[data-open]');if(o&&o.tagName!=='DIV'){e.preventDefault();renderOthers();const dl=document.getElementById(o.dataset.open);dl.querySelectorAll('iframe[data-src]').forEach(f=>{if(!f.src)f.src=f.dataset.src});dl.showModal()}
+  if(e.target.closest('[data-close]'))e.target.closest('dialog').close();
+  if(e.target.tagName==='DIALOG')e.target.close();
+});
+load();
+</script>
+</body>
+</html>
